@@ -26,12 +26,13 @@ SECRET_KEY = 'django-insecure-#*vhme-ee65!l*ce3c1l0^)toyhxj&#515fz4nv5^=^t4&h-ry
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
 
 INSTALLED_APPS = [
+    'jazzmin',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -39,7 +40,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'myapp',
-    'ckeditor'
+    'ckeditor',
 ]
 
 MIDDLEWARE = [
